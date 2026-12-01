@@ -391,6 +391,7 @@ func (self *State) bar() string
 date -d "1 day [ago] 2020-07-01" "+%Y-%m-%d %H:%M:%S"
 date -d @1612345678
 curl -k -H "Content-type: application/json" -X POST -d '{"a":1}' https://ip:port/path
+curl --data-urlencode "kw=$1" --data-urlencode "txt@$2" -H "Content-type: application/x-www-form-urlencoded" url
 ssh -fN -L 0.0.0.0:l_port:r_ip:r_port -p r_port r_ip
 sed "addr1[,addr2!]{cmd1;!cmd2}"
 @@
